@@ -45,24 +45,24 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 | --- | --- | --- | --- | --- |
-| [x] | Dépôt Git créé et partagé avec l'enseignant | | fait | |
-| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | fait | |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | fait | on a suivi les exemples donnees par monsieur |
-| [x] | Connexion à la base configurée et testée | | fait | |
-| [x] | Répartition des tâches entre les deux membres du binôme | | fait | On s'est departage les taches vendredi et on a commence le projet samedi |
+| [x] | Dépôt Git créé et partagé avec l'enseignant | ETU004724 | fait | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | ETU004675 | fait | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | ETU004724 | fait | on a suivi les exemples donnees par monsieur |
+| [x] | Connexion à la base configurée et testée | ETU004675 | fait | |
+| [x] | Répartition des tâches entre les deux membres du binôme | ETU004675 | fait | On s'est departage les taches vendredi et on a commence le projet samedi |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 | --- | --- | --- | --- | --- |
-| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | fait | |
-| [x] | Modèle conceptuel de données (MCD) dessiné | | fait | |
-| [x] | Modèle logique de données (MLD) rédigé | | fait | |
-| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | fait | |
-| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | fait | |
-| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | fait | |
-| [x] | Table des pannes de moto (date de début, date de fin) | | fait | |
-| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | fait | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | ETU004724 | fait | |
+| [x] | Modèle conceptuel de données (MCD) dessiné | ETU004724 | fait | |
+| [x] | Modèle logique de données (MLD) rédigé | ETU004724 | fait | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | ETU004675 | fait | |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | ETU004675 | fait | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | fait | ETU004675 |
+| [x] | Table des pannes de moto (date de début, date de fin) | ETU004675 | fait | |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | ETU004675 | fait | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
@@ -70,12 +70,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 | --- | --- | --- | --- | --- |
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [x] | Script `insert_data.sql` créé | ETU004724 | fait | |
+| [x] | Au moins 4 motos et 4 livreurs | ETU004724 | fait | |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | ETU004724 | fait | |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | ETU004724 | fait | |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | ETU004625 | fait | |
+| [x] | Pannes insérées, dont une qui chevauche deux mois | ETU004724 | fait | |
 
 ## 3. Saisie des tournées
 
