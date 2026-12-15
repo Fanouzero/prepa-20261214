@@ -23,7 +23,7 @@
 | Étudiant 2 : user Git | Fanouzero |
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL |
 | Lien du dépôt Git | https://github.com/Fanouzero/prepa-20261214 |
-| Date de dernière mise à jour | 15/12/26 a 10h02 |
+| Date de dernière mise à jour | 15/12/26 a 10h58 |
 
 ## Avancement global
 
@@ -34,7 +34,7 @@
 | 2. Jeu de données de test | 6 / 6 |
 | 3. Saisie des tournées |  5 / 5 |
 | 4. Requêtes : bénéfices et rentabilité | 6 / 6 |
-| 5. Pannes et disponibilité | / 5 |
+| 5. Pannes et disponibilité | 5 / 5 |
 | 6. Salaire des livreurs | / 7 |
 | 7. Application web (Flight MVC) | / 7 |
 | 8. Finalisation | / 5 |
@@ -105,11 +105,11 @@ Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dan
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 | --- | --- | --- | --- | --- |
-| [ ] | Saisie d'une période de panne pour une moto | | À faire | |
-| [ ] | 1. Motos disponibles à une date donnée (non en panne à cette date) | | À faire | |
-| [ ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | | À faire | |
-| [ ] | Cas testé : panne à cheval sur deux mois | | À faire | |
-| [ ] | Résultats vérifiés à la main sur un exemple | | À faire | |
+| [x] | Saisie d'une période de panne pour une moto | ETU004675 | fait | |
+| [x] | 1. Motos disponibles à une date donnée (non en panne à cette date) | ETU004675 | fait | |
+| [x] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | ETU004675 | fait | |
+| [x] | Cas testé : panne à cheval sur deux mois | ETU004724 | fait | |
+| [x] | Résultats vérifiés à la main sur un exemple | ETU004724 | fait | |
 
 ## 6. Salaire des livreurs
 
