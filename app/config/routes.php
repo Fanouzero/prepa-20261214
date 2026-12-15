@@ -19,6 +19,6 @@ Flight::group('', function () {
     Flight::route('POST /pannes/ajouter', [PanneController::class, 'ajouter']);
 
     Flight::route('GET /disponibles', [PanneController::class, 'disponibles']);
-    Flight::route('GET /taux-pannes', [PanneController::class, 'tauxPannes']);
+    Flight::route('GET /taux_pannes', [PanneController::class, 'tauxPannes']);
 
 }, [new AuthMiddleware()]);

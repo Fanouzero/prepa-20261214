@@ -16,7 +16,7 @@ nav a{margin-right:.8rem}
 <nav>
   <a href="/">Tournées</a><a href="/motos">Motos</a><a href="/pannes">Pannes</a>
   <a href="/journalier">Liste par jour</a><a href="/benefices">Bénéfices</a><a href="/rentables">Plus rentables</a>
-  <a href="/disponibles">Disponibles</a><a href="/taux-pannes">Taux pannes</a>
+  <a href="/disponibles">Disponibles</a><a href="/taux_pannes">Taux pannes</a>
   <a href="/salaires">Salaires</a><a href="/taux">Pourcentages</a>
 </nav>
 <?php endif; ?>
