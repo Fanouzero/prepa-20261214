@@ -23,7 +23,7 @@
 | Étudiant 2 : user Git | Fanouzero |
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL |
 | Lien du dépôt Git | https://github.com/Fanouzero/prepa-20261214 |
-| Date de dernière mise à jour | 14/12/26 a 15h39 |
+| Date de dernière mise à jour | 15/12/26 a 9h47 |
 
 ## Avancement global
 
@@ -60,7 +60,7 @@
 | [x] | Modèle logique de données (MLD) rédigé | ETU004724 | fait | |
 | [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | ETU004675 | fait | |
 | [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | ETU004675 | fait | |
-| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | fait | ETU004675 |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | ETU004675 | fait | |
 | [x] | Table des pannes de moto (date de début, date de fin) | ETU004675 | fait | |
 | [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | ETU004675 | fait | |
 
