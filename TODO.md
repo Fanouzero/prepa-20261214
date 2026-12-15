@@ -74,18 +74,18 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 | [x] | Au moins 4 motos et 4 livreurs | ETU004724 | fait | |
 | [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | ETU004724 | fait | |
 | [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | ETU004724 | fait | |
-| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | ETU004625 | fait | |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | ETU004675 | fait | |
 | [x] | Pannes insérées, dont une qui chevauche deux mois | ETU004724 | fait | |
 
 ## 3. Saisie des tournées
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 | --- | --- | --- | --- | --- |
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
+| [x] | Formulaire de saisie : date et heure de début | ETU004675 | fait | |
+| [x] | Formulaire de saisie : date et heure de fin | ETU004675 | fait | |
+| [x] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | ETU004675 | fait | |
+| [x] | Formulaire de saisie : montant du carburant | ETU004675 | fait | |
+| [x] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | ETU004724 | fait | |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
